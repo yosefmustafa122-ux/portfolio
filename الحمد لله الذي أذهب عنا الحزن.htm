@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yosef Mustafa | Graphic Designer</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Cairo',sans-serif;}
+body{background:#111;color:#eee;line-height:1.6;direction:rtl;scroll-behavior:smooth;}
+header{background:#000;padding:15px 30px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 2px 10px rgba(0,0,0,0.5);}
+header img{height:50px;}
+header h1{font-size:22px;margin-right:10px;color:#f97316;}
+nav a{color:#eee;margin:0 10px;text-decoration:none;font-weight:bold;transition:color 0.3s;}
+nav a:hover{color:#f97316;}
+section{padding:50px 20px;max-width:1100px;margin:auto;}
+h2{text-align:center;margin-bottom:30px;color:#f97316;font-size:26px;}
+h3{color:#f97316;margin:20px 0;text-align:right;}
+.portfolio, .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;}
+.card, .item{background:#1a1a1a;padding:20px;border-radius:12px;text-align:center;box-shadow:0 4px 15px rgba(0,0,0,0.5);transition:transform 0.3s,box-shadow 0.3s,opacity 0.6s;}
+.card:hover, .item:hover{transform:translateY(-5px) scale(1.05);box-shadow:0 0 20px #f97316;}
+.card h3{margin-bottom:10px;color:#f97316;}
+.item img{max-width:100%;border-radius:10px;margin-bottom:10px;opacity:0;transform:scale(0.95);transition:opacity 0.6s, transform 0.6s;cursor:pointer;}
+.item.visible img{opacity:1;transform:scale(1);}
+.contact p{text-align:center;margin:10px 0;}
+footer{background:#000;color:#eee;text-align:center;padding:15px;margin-top:30px;}
+footer a{color:#f97316;margin:0 8px;text-decoration:none;}
+#backToTop{position:fixed;top:20px;right:20px;background:#f97316;color:#000;padding:10px 12px;border-radius:50%;font-size:20px;cursor:pointer;transition:transform 0.3s,box-shadow 0.3s;z-index:1000;}
+#backToTop:hover{transform:scale(1.2);box-shadow:0 0 15px #f97316;}
+
+/* Lightbox */
+#lightboxOverlay{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.9);display:none;align-items:center;justify-content:center;z-index:9999;}
+#lightboxOverlay img{max-width:90%;max-height:90%;border-radius:12px;box-shadow:0 0 20px #f97316;}
+
+/* Responsive */
+@media(max-width:768px){header{flex-direction:column;align-items:flex-start;} nav{margin-top:10px;} .portfolio, .services{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+
+<header>
+  <div style="display:flex;align-items:center;position:relative;">
+    <img src="images/logo.png" alt="Logo">
+    <h1>Yosef Mustafa</h1>
+  </div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p style="text-align:center;max-width:700px;margin:auto;">
+    I am Yosef Mustafa, a Graphic Designer based in Mansoura, Egypt. Specialized in social media, advertising, and visual identities. Worked with clients from Egypt and the Gulf providing creative solutions.
+  </p>
+</section>
+
+<section id="services">
+  <h2>Services</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Social Media Posters</h3>
+      <p>Creative posts and advertisements for social media.</p>
+    </div>
+    <div class="card">
+      <h3>Visual Identity</h3>
+      <p>Complete branding and visual identity solutions.</p>
+    </div>
+  </div>
+</section>
+
+<section id="portfolio">
+  <h2>Portfolio</h2>
+
+  <!-- Social Media -->
+  <h3>📱 Social Media</h3>
+  <h4>Domty Project</h4>
+  <div class="portfolio">
+    <div class="item"><img src="images/domty2.png" alt="Domty 2"><p>Domty 2</p></div>
+    <div class="item"><img src="images/domty3.png" alt="Domty 3"><p>Domty 3</p></div>
+  </div>
+
+BaBa, [9/7/2025 6:23 AM]
+<h4 style="margin-top:20px;">CoffeeBaja Project</h4>
+  <div class="portfolio">
+    <div class="item"><img src="images/coffee1.png" alt="Coffee 1"><p>Coffee 1</p></div>
+    <div class="item"><img src="images/coffee2.png" alt="Coffee 2"><p>Coffee 2</p></div>
+    <div class="item"><img src="images/coffee3.png" alt="Coffee 3"><p>Coffee 3</p></div>
+  </div>
+
+  <!-- Branding -->
+  <h3 style="margin-top:40px;">🎨 Branding</h3>
+  <h4>DecorHousing Project</h4>
+  <div class="portfolio">
+    <div class="item"><img src="images/Artboard1.png" alt="Artboard 1"><p>Artboard 1</p></div>
+    <div class="item"><img src="images/Artboard2.png" alt="Artboard 2"><p>Artboard 2</p></div>
+    <div class="item"><img src="images/Artboard3.png" alt="Artboard 3"><p>Artboard 3</p></div>
+    <div class="item"><img src="images/Artboard4.png" alt="Artboard 4"><p>Artboard 4</p></div>
+    <div class="item"><img src="images/Artboard5.png" alt="Artboard 5"><p>Artboard 5</p></div>
+    <div class="item"><img src="images/Artboard6.png" alt="Artboard 6"><p>Artboard 6</p></div>
+    <div class="item"><img src="images/Artboard7.png" alt="Artboard 7"><p>Artboard 7</p></div>
+    <div class="item"><img src="images/Artboard8.png" alt="Artboard 8"><p>Artboard 8</p></div>
+  </div>
+
+  <div style="text-align:center; margin-top:30px;">
+    <a href="https://www.behance.net/mostafarizkrizk" target="_blank" style="color:#f97316; font-weight:bold;">See more on Behance</a>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact Me</h2>
+  <p>📧 Email: <a href="mailto:yosefmustafa122@gmail.com" style="color:#f97316;">yosefmustafa122@gmail.com</a></p>
+  <p>📱 WhatsApp: <a href="https://wa.me/201552530152" target="_blank" style="color:#f97316;">01552530152</a></p>
+</section>
+
+<!-- Back to Top -->
+<div id="backToTop">&#8679;</div>
+
+<!-- Lightbox Overlay -->
+<div id="lightboxOverlay"><img src="" alt="Expanded Image"></div>
+
+<footer>
+  <p>© 2025 Yosef Mustafa. All rights reserved.</p>
+  <p>
+    <a href="https://www.behance.net/mostafarizkrizk" target="_blank">Behance</a>
+    <a href="mailto:yosefmustafa122@gmail.com">Email</a>
+    <a href="https://wa.me/201552530152" target="_blank">WhatsApp</a>
+  </p>
+</footer>
+
+<script>
+// Scroll animations for images
+const items = document.querySelectorAll('.item');
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting){
+      entry.target.classList.add('visible');
+    }
+  });
+},{threshold:0.3});
+items.forEach(item => observer.observe(item));
+
+// Back to top button
+const backBtn = document.getElementById('backToTop');
+backBtn.addEventListener('click',()=>{window.scrollTo({top:0,behavior:'smooth'});});
+
+// Lightbox functionality
+const lightboxOverlay = document.getElementById('lightboxOverlay');
+const lightboxImg = lightboxOverlay.querySelector('img');
+
+items.forEach(item => {
+  const img = item.querySelector('img');
+  img.addEventListener('click', ()=>{
+    lightboxImg.src = img.src;
+    lightboxOverlay.style.display = 'flex';
+  });
+});
+
+lightboxOverlay.addEventListener('click', ()=>{
+  lightboxOverlay.style.display = 'none';
+});
+</script>
+
+</body>
+</html>
